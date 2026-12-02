@@ -4,11 +4,11 @@
 
 Valorant is a 5v5 competitive first-person shooter game. Players choose characters called agents, which have unique abilities and belong to four roles: Duelist, Initiator, Controller, and Sentinel. Players are also divided into competitive ranks based on their skill levels.
 
-Project Overview
+# Project Overview
 
 This HCDE 410 final project explores the relationship between agent popularity and performance across eight competitive ranks, from Iron to Immortal. It also examines how these patterns differ among the four agent roles.
 
-Dataset
+# Dataset
 
 The data is collected from Tracker.gg and includes agent names, roles, competitive ranks, pick rates, and win rates.
 
